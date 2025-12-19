@@ -1,0 +1,21 @@
+# GUEDES-OKÊ AUTO+ - Dependências Python
+# Para deploy no Render.com
+
+# Framework Web
+Flask==3.0.0
+Werkzeug==3.0.1
+
+# Mercado Pago SDK (OFICIAL)
+mercadopago==2.2.3
+
+# Servidor WSGI para produção
+gunicorn==21.2.0
+
+# Requisições HTTP
+requests==2.31.0
+
+# Utilitários
+python-dateutil==2.8.2
+
+# Segurança
+cryptography==41.0.7
